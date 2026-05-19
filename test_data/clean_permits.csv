@@ -1,0 +1,6 @@
+permit_number,street_address,city,state,zip,contractor_name,work_category,record_type,permit_issue_date,estimate_cost,record_status,source_url,bed,bath,sqft,leftover_data,description
+LA-2024-001,123 Main St,Los Angeles,CA,90001,Acme Construction,Renovation,,2024-03-15,45000.00,Issued,,3,2,1500,"{""inspector_notes"": ""Pending inspection""}",Kitchen remodel
+LA-2024-002,456 Oak Ave,Los Angeles,CA,90002-1234,BuildIt Inc,New Construction,,2024-03-22,275000.00,Approved,,4,3,2400,,New single-family home
+LA-2024-003,789 Pine Rd,Los Angeles,CA,90003,,Demolition,,2024-04-01,5000.00,Pending,,,,,,Garage demo
+SF-2024-100,100 Market St,San Francisco,CA,94103,SF Builders LLC,Commercial,Building,2024-02-10,1200000.00,Issued,,,,5500,,Office tenant improvement
+SF-2024-101,250 Mission Blvd,San Francisco,CA,94110,Doe Construction,Residential,Building,2024-02-25,75000.00,Issued,,2,1,900,,Add bathroom and master suite

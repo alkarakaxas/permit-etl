@@ -1,0 +1,4 @@
+PERMIT#,Address,City,STATE,ZipCode,Contractor,Type of Work,Status,Issue Date,Valuation,Bedrooms,Bathrooms,Floor Area,Description,inspector_notes
+LA-2024-001,123 Main St,Los Angeles,CA,90001,Acme Construction,Renovation,Issued,2024-03-15,"$45,000.00",3,2,1500,Kitchen remodel,Pending inspection
+LA-2024-002,456 Oak Ave,Los Angeles,CA,90002-1234,BuildIt Inc,New Construction,Approved,03/22/2024,275000,4,3,2400,New single-family home,
+LA-2024-003,789 Pine Rd,Los Angeles,CA,90003,,Demolition,Pending,2024-04-01,5000,,,,Garage demo,

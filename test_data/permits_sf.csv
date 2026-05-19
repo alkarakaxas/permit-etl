@@ -1,0 +1,3 @@
+case_number,site_address,municipality,province,postal,applicant_name,work_class,permit_type,date_issued,estimated_cost,permit_status,beds,baths,square_feet,scope
+SF-2024-100,100 Market St,San Francisco,CA,94103,SF Builders LLC,Commercial,Building,2024-02-10,"1,200,000",Issued,,,5500,Office tenant improvement
+SF-2024-101,250 Mission Blvd,San Francisco,CA,94110,Doe Construction,Residential,Building,2024-02-25,75000,Issued,2,1,900,Add bathroom and master suite
